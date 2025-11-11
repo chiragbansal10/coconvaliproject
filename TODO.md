@@ -1,0 +1,4 @@
+- [x] Remove showMegaMenu state and toggleMegaMenu function from Header.js
+- [x] Remove onClick handler from PRODUCTS button
+- [x] Remove conditional className 'show' from mega-menu div
+- [x] Remove active class conditional from PRODUCTS button
